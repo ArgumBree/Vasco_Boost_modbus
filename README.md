@@ -63,7 +63,7 @@ It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everythi
 | Parity | Serial | `N` | `N`, `E` or `O` |
 | Stop bits | Serial | `1` | `1` or `2` |
 | Data bits | Serial | `8` | `7` or `8` |
-| Name | Both | `Vasco D350 Boost` | Device name in Home Assistant |
+| Name | Both | `Vasco` | Device name in Home Assistant |
 | Modbus slave ID | Both | `1` | Slave/unit address of the ventilation unit |
 | Model | Both | `275` | `350`, `425` or `500` |
 
