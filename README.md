@@ -1,4 +1,4 @@
-# Vasco D350 Boost – Home Assistant integration
+# Vasco 275/350/425/500 Boost ventilation unit – Home Assistant integration
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
 [![HACS validation](https://github.com/ArgumBree/Vasco_Boost_modbus/actions/workflows/hacs.yml/badge.svg)](https://github.com/ArgumBree/Vasco_Boost_modbus/actions/workflows/hacs.yml)
