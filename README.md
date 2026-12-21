@@ -1,6 +1,6 @@
 # Vasco 275/350/425/500 Boost – Home Assistant integration
 
-Stand-alone custom integration for Vasco Boost WtW units over Modbus
+Stand-alone custom integration for Vasco Boost ventilation units over Modbus
 (TCP gateway). A separate modbus rtu to tcp gateway is needed.
 
 ## Install
