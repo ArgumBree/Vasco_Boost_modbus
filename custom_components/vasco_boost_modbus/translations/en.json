@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Vasco D350 Boost",
+        "title": "Vasco 275/350/425/500 Boost",
         "description": "How is the unit connected?",
         "menu_options": {
           "tcp": "Modbus TCP (gateway)",
