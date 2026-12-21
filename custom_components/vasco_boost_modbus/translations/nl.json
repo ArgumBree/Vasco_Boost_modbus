@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vasco D350 Boost",
+        "description": "Hoe is het toestel verbonden?",
+        "menu_options": {
+          "tcp": "Modbus TCP (gateway)",
+          "serial": "Modbus RTU (seriële poort)"
+        }
+      },
+      "tcp": {
+        "title": "Modbus TCP",
+        "data": {
+          "host": "Host",
+          "port": "Poort",
+          "name": "Naam",
+          "slave_id": "Modbus slave-ID",
+          "model": "Model"
+        }
+      },
+      "serial": {
+        "title": "Modbus RTU",
+        "data": {
+          "serial_port": "Seriële poort",
+          "baudrate": "Baudrate",
+          "parity": "Pariteit",
+          "stopbits": "Stopbits",
+          "bytesize": "Databits",
+          "name": "Naam",
+          "slave_id": "Modbus slave-ID",
+          "model": "Model"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Geen antwoord van het toestel. Controleer de verbindingsinstellingen.",
+      "unknown": "Onverwachte fout."
+    },
+    "abort": {
+      "already_configured": "Dit toestel is al geconfigureerd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling-opties",
+        "data": {
+          "scan_interval": "Updating-interval (s)",
+          "request_delay": "Wachttijd tussen twee Modbus-verzoeken (s)",
+          "address_offset": "Adresoffset bij elk register"
+        },
+        "data_description": {
+          "address_offset": "Gebruik -1 als de registernummers in de Vasco-documentatie 1-gebaseerd zijn en de waarden verschoven lijken."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vasco D350 Boost",
+        "description": "How is the unit connected?",
+        "menu_options": {
+          "tcp": "Modbus TCP (gateway)",
+          "serial": "Modbus RTU (serial port)"
+        }
+      },
+      "tcp": {
+        "title": "Modbus TCP",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "name": "Name",
+          "slave_id": "Modbus slave ID",
+          "model": "Model"
+        }
+      },
+      "serial": {
+        "title": "Modbus RTU",
+        "data": {
+          "serial_port": "Serial port",
+          "baudrate": "Baud rate",
+          "parity": "Parity",
+          "stopbits": "Stop bits",
+          "bytesize": "Data bits",
+          "name": "Name",
+          "slave_id": "Modbus slave ID",
+          "model": "Model"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No answer from the unit. Check the connection settings.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This unit is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling options",
+        "data": {
+          "scan_interval": "Update interval (s)",
+          "request_delay": "Delay between two Modbus requests (s)",
+          "address_offset": "Address offset added to every register"
+        },
+        "data_description": {
+          "address_offset": "Use -1 if the register numbers in the Vasco documentation are 1-based and values look shifted."
+        }
+      }
+    }
+  }
+}
