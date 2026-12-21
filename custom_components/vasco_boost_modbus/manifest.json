@@ -1,6 +1,6 @@
 {
   "domain": "vasco_boost_modbus",
-  "name": "Vasco D350 Boost",
+  "name": "Vasco 275/350/425/500 Boost",
   "codeowners": ["@ArgumBree"],
   "config_flow": true,
   "documentation": "https://github.com/ArgumBree/Vasco_Boost_modbus",
