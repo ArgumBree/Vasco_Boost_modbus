@@ -8,6 +8,7 @@ Stand-alone custom integration for Vasco Boost WtW units over Modbus
 2. Restart Home Assistant.
 3. Settings → Devices & services → Add integration → **Vasco 275/350/425/500 Boost**.
 4. Choose Modbus TCP or serial, enter host/port (or serial settings) and the slave ID.
+5. Modbus gateway communication settings: 9600 8N1
 
 ## Behaviour
 * Every register is read with its **own** Modbus request (function 03, count 1). The
