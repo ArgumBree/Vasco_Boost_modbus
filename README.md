@@ -65,7 +65,7 @@ It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everythi
 | Data bits | Serial | `8` | `7` or `8` |
 | Name | Both | `Vasco D350 Boost` | Device name in Home Assistant |
 | Modbus slave ID | Both | `1` | Slave/unit address of the ventilation unit |
-| Model | Both | `350D` | `350D`, `400D` or `500D` |
+| Model | Both | `275` | `350`, `425` or `500` |
 
 The integration tests the connection before it is created.
 
@@ -153,12 +153,12 @@ Set the ventilation to high for 30 minutes:
 actions:
   - action: number.set_value
     target:
-      entity_id: number.vasco_d350_boost_timer_duurtijd
+      entity_id: number.vasco_boost_timer_duurtijd
     data:
       value: 30
   - action: select.select_option
     target:
-      entity_id: select.vasco_d350_boost_gewenste_snelheid
+      entity_id: select.vasco_boost_gewenste_snelheid
     data:
       option: "Timer stand hoog"
 ```
