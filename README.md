@@ -1,4 +1,4 @@
-<img width="699" height="268" alt="logo vasco" src="https://github.com/user-attachments/assets/8d9552be-a39c-4191-bd7e-8ede327ed65e" /># Vasco 275/350/425/500 Boost – Home Assistant integration
+# Vasco 275/350/425/500 Boost – Home Assistant integration
 
 Stand-alone custom integration for Vasco Boost WtW units over Modbus
 (TCP gateway or RTU serial). A separate modbus tcp/rtu gateway is needed.
