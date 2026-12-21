@@ -28,6 +28,7 @@ class VascoSensor(VascoEntity, SensorEntity):
     def __init__(self, coordinator: VascoCoordinator, definition: SensorDef) -> None:
         super().__init__(coordinator, definition.key, definition.name)
         self._def = definition
+        self._attr_entity_category = definition.entity_category
         self._attr_native_unit_of_measurement = definition.unit
         self._attr_device_class = definition.device_class
         self._attr_state_class = definition.state_class

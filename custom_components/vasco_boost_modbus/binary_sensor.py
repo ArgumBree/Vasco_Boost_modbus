@@ -35,6 +35,7 @@ class VascoBinarySensor(VascoEntity, BinarySensorEntity):
     ) -> None:
         super().__init__(coordinator, definition.key, definition.name)
         self._def = definition
+        self._attr_entity_category = definition.entity_category
 
     @property
     def is_on(self) -> bool | None:

@@ -30,6 +30,7 @@ class VascoButton(VascoEntity, ButtonEntity):
     def __init__(self, coordinator: VascoCoordinator, definition: ButtonDef) -> None:
         super().__init__(coordinator, definition.key, definition.name)
         self._def = definition
+        self._attr_entity_category = definition.entity_category
 
     @property
     def available(self) -> bool:

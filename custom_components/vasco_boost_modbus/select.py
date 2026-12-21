@@ -30,6 +30,7 @@ class VascoSelect(VascoEntity, SelectEntity):
     def __init__(self, coordinator: VascoCoordinator, definition: SelectDef) -> None:
         super().__init__(coordinator, definition.key, definition.name)
         self._def = definition
+        self._attr_entity_category = definition.entity_category
         self._attr_options = list(definition.options.values())
 
     @property

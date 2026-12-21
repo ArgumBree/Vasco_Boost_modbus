@@ -6,7 +6,7 @@ from dataclasses import dataclass
 
 from homeassistant.components.number import NumberDeviceClass
 from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
-from homeassistant.const import PERCENTAGE, UnitOfTemperature, UnitOfTime
+from homeassistant.const import PERCENTAGE, EntityCategory, UnitOfTemperature, UnitOfTime
 
 DOMAIN = "vasco_boost_modbus"
 MANUFACTURER = "Vasco"
@@ -29,16 +29,16 @@ CONF_ADDRESS_OFFSET = "address_offset"
 CONNECTION_TCP = "tcp"
 CONNECTION_SERIAL = "serial"
 
-MODELS = ["275", "350", "425", "500"]
+MODELS = ["350D", "400D", "500D"]
 
-DEFAULT_NAME = "Vasco"
+DEFAULT_NAME = "Vasco D350 Boost"
 DEFAULT_PORT = 502
 DEFAULT_SLAVE_ID = 1
 DEFAULT_BAUDRATE = 9600
 DEFAULT_PARITY = "N"
 DEFAULT_STOPBITS = 1
 DEFAULT_BYTESIZE = 8
-DEFAULT_SCAN_INTERVAL = 5  # seconds
+DEFAULT_SCAN_INTERVAL = 30  # seconds
 DEFAULT_REQUEST_DELAY = 0.1  # seconds between two modbus requests
 DEFAULT_ADDRESS_OFFSET = 0
 
@@ -57,6 +57,7 @@ class RegisterDef:
     # For float32: True means the *second* register holds the high word
     # (this is what "swap: word" meant in the Modbus Manager template).
     swap_words: bool = False
+    entity_category: EntityCategory | None = None
 
     @property
     def count(self) -> int:
@@ -108,6 +109,7 @@ class ButtonDef:
     name: str
     address: int
     value: int
+    entity_category: EntityCategory | None = None
 
 
 ERROR_CODES: dict[int, str] = {
@@ -145,6 +147,7 @@ SENSORS: tuple[SensorDef, ...] = (
     ),
     SensorDef(
         key="foutcode",
+        entity_category=EntityCategory.DIAGNOSTIC,
         name="Foutcode",
         address=41003,
         value_map=ERROR_CODES,
@@ -204,6 +207,7 @@ SENSORS: tuple[SensorDef, ...] = (
     ),
     SensorDef(
         key="rpm_uitlaatventilator",
+        entity_category=EntityCategory.DIAGNOSTIC,
         name="RPM uitlaatventilator",
         address=41043,
         unit="rpm",
@@ -212,6 +216,7 @@ SENSORS: tuple[SensorDef, ...] = (
     ),
     SensorDef(
         key="rpm_toevoerventilator",
+        entity_category=EntityCategory.DIAGNOSTIC,
         name="RPM toevoerventilator",
         address=41044,
         unit="rpm",
@@ -220,6 +225,7 @@ SENSORS: tuple[SensorDef, ...] = (
     ),
     SensorDef(
         key="luchtfilter_resterende_tijd",
+        entity_category=EntityCategory.DIAGNOSTIC,
         name="Luchtfilter resterende tijd",
         address=41040,
         state_class=SensorStateClass.MEASUREMENT,
@@ -234,7 +240,12 @@ SENSORS: tuple[SensorDef, ...] = (
 )
 
 BINARY_SENSORS: tuple[BinarySensorDef, ...] = (
-    BinarySensorDef(key="filter_vuil", name="Filter vuil", address=41014),
+    BinarySensorDef(
+        key="filter_vuil",
+        name="Filter vuil",
+        address=41014,
+        entity_category=EntityCategory.DIAGNOSTIC,
+    ),
 )
 
 SELECTS: tuple[SelectDef, ...] = (
@@ -257,6 +268,7 @@ SELECTS: tuple[SelectDef, ...] = (
 NUMBERS: tuple[NumberDef, ...] = (
     NumberDef(
         key="tijdsduur_timer",
+        entity_category=EntityCategory.CONFIG,
         name="Timer duurtijd",
         address=41501,
         unit=UnitOfTime.MINUTES,
@@ -270,6 +282,7 @@ NUMBERS: tuple[NumberDef, ...] = (
 BUTTONS: tuple[ButtonDef, ...] = (
     ButtonDef(
         key="filtertimer_resetten",
+        entity_category=EntityCategory.CONFIG,
         name="Filtertimer resetten",
         address=42000,
         value=0,
