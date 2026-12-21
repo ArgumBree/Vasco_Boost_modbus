@@ -10,8 +10,6 @@
 
 A stand-alone Home Assistant integration for **Vasco 275/350/425/500 Boost** ventilation units, using **Modbus** (TCP gateway or RTU serial). It reads temperatures, fan speeds, filter and error status, and lets you set the ventilation speed and timer from Home Assistant.
 
-It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everything is set up from the UI.
-
 > This is an unofficial, community project. It is not affiliated with or endorsed by Vasco.
 
 ## Features
