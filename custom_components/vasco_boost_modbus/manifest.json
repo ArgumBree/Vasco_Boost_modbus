@@ -1,12 +1,12 @@
 {
   "domain": "vasco_boost_modbus",
   "name": "Vasco 275/350/425/500 Boost",
-  "codeowners": [],
+  "codeowners": ["@ArgumBree"],
   "config_flow": true,
-  "documentation": "https://github.com/argumbree/vasco_boost_modbus",
+  "documentation": "https://github.com/ArgumBree/Vasco_Boost_modbus",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/argumbree/vasco_boost_modbus/issues",
+  "issue_tracker": "https://github.com/ArgumBree/Vasco_Boost_modbus/issues",
   "requirements": ["pymodbus>=3.6.0"],
   "version": "1.0.0"
 }
