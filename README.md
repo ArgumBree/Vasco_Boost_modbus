@@ -8,7 +8,7 @@
   <img src="custom_components/vasco_boost_modbus/brand/logo.png" alt="Vasco" width="300">
 </p>
 
-A stand-alone Home Assistant integration for **Vasco 350D / 400D / 500D Boost** ventilation units, using **Modbus** (TCP gateway or RTU serial). It reads temperatures, fan speeds, filter and error status, and lets you set the ventilation speed and timer from Home Assistant.
+A stand-alone Home Assistant integration for **Vasco 275/350/425/500 Boost** ventilation units, using **Modbus** (TCP gateway or RTU serial). It reads temperatures, fan speeds, filter and error status, and lets you set the ventilation speed and timer from Home Assistant.
 
 It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everything is set up from the UI.
 
@@ -25,7 +25,7 @@ It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everythi
 
 ## Requirements
 
-- A Vasco 350D, 400D or 500D Boost unit reachable over Modbus
+- A Vasco 275, 350, 425, 500 Boost unit reachable over Modbus
 - A Modbus connection to the unit, either:
   - a Modbus TCP gateway (host/IP and port), or
   - a serial (RS-485) adapter connected to Home Assistant
@@ -39,7 +39,7 @@ It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everythi
 1. Open **HACS** in Home Assistant.
 2. Menu (⋮, top right) → **Custom repositories**.
 3. Add `https://github.com/ArgumBree/Vasco_Boost_modbus` with category **Integration**.
-4. Search for **Vasco D350 Boost** and click **Download**.
+4. Search for **Vasco 275/350/425/500 Boost** and click **Download**.
 5. Restart Home Assistant.
 
 ### Manual
@@ -51,7 +51,7 @@ It replaces the earlier *Modbus Manager* YAML template: no YAML needed, everythi
 ## Configuration
 
 1. Go to **Settings → Devices & services → Add integration**.
-2. Search for **Vasco D350 Boost**.
+2. Search for **Vasco 275/350/425/500 Boost**.
 3. Choose the connection type and fill in the details:
 
 | Field | Applies to | Default | Description |
