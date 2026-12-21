@@ -29,7 +29,7 @@ CONF_ADDRESS_OFFSET = "address_offset"
 CONNECTION_TCP = "tcp"
 CONNECTION_SERIAL = "serial"
 
-MODELS = ["350D", "400D", "500D"]
+MODELS = ["275", "350", "425", "500"]
 
 DEFAULT_NAME = "Vasco D350 Boost"
 DEFAULT_PORT = 502
